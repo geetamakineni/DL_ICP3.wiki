@@ -194,6 +194,7 @@ plt.show()
 
 ```
 **Output:**
+
 ![](https://github.com/geetamakineni/DL_ICP3/blob/master/Task4.PNG)
 
 
