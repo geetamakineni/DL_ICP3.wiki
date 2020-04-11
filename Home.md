@@ -57,8 +57,8 @@ test_loss, test_acc = model.evaluate(X_test, y_test)
 print(test_acc)
 ```
 
-Output:
-
+**Output:**
+![](https://github.com/geetamakineni/DL_ICP3/blob/master/Task1.PNG)
 
 **Task 2.**
 Add embedding layer to the model, did you experience any improvement?
@@ -112,6 +112,7 @@ print(test_acc)
 
 ```
 **Output:**
+https://github.com/geetamakineni/DL_ICP3/blob/master/Task2.PNG
 
 
 
@@ -166,6 +167,7 @@ print(test_acc)
 ```
 
 **Output:**
+https://github.com/geetamakineni/DL_ICP3/blob/master/Task3.PNG
 
 
 
@@ -193,6 +195,7 @@ plt.show()
 
 ```
 **Output:**
+https://github.com/geetamakineni/DL_ICP3/blob/master/Task4.PNG
 
 
 
