@@ -60,7 +60,8 @@ print(test_acc)
 Output:
 
 
-**Task 2.**Add embedding layer to the model, did you experience any improvement?
+**Task 2.**
+Add embedding layer to the model, did you experience any improvement?
 
 **Code:**
 
@@ -110,11 +111,12 @@ test_loss, test_acc = model.evaluate(paded_test, y_test)
 print(test_acc)
 
 ```
-Output:
+**Output:**
 
 
 
-**Task 3.**Apply the code on 20_newsgroup data set we worked in the previous classesfromsklearn.datasets importfetch_20newsgroupsnewsgroups_train =fetch_20newsgroups(subset='train', shuffle=True, categories=categories,)
+**Task 3.**
+Apply the code on 20_newsgroup data set we worked in the previous classesfromsklearn.datasets importfetch_20newsgroupsnewsgroups_train =fetch_20newsgroups(subset='train', shuffle=True, categories=categories,)
 
 **Code:**
 ```
@@ -163,11 +165,12 @@ test_loss, test_acc = model.evaluate(paded_test, y_test)
 print(test_acc)
 ```
 
-Output:
+**Output:**
 
 
 
-**Task 4.**Plot the loss and accuracy using history object
+**Task 4.**
+Plot the loss and accuracy using history object
 
 **Code:**
 #Extend Above
@@ -189,7 +192,7 @@ plt.legend(['train', 'test'], loc='upper left')
 plt.show()
 
 ```
-Output:
+**Output:**
 
 
 
