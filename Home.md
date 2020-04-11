@@ -15,8 +15,10 @@ Google Colab,
 PyCharm IDE or Jupyter Notebook
 
 **Work Flow:**
+
 **Task 1.**
 In the code provided there are three mistake which stopsthe code from runningsuccessfully; find those mistakes and explain why they need to be corrected to be able to get the code run.
+
 **Code:**
 ```
 from keras.models import Sequential
