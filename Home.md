@@ -198,6 +198,7 @@ plt.show()
 ![](https://github.com/geetamakineni/DL_ICP3/blob/master/Task4.PNG)
 
 ***Bonus question**
+
 1.Predict over one sample of data and check what will bethe prediction for that.
 
 **Code:**
