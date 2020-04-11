@@ -17,6 +17,7 @@ PyCharm IDE or Jupyter Notebook
 Work Flow:
 Task 1.In the code provided there are three mistake which stopsthe code from runningsuccessfully; find those mistakes and explain why they need to be corrected to be able to get the code run.
 Code:
+'''
 from keras.preprocessing.text import Tokenizer
 import pandas as pd
 from sklearn import preprocessing
@@ -49,6 +50,7 @@ model.compile(loss='sparse_categorical_crossentropy',optimizer='adam',metrics=['
 history=model.fit(X_train,y_train, epochs=5, verbose=True, validation_data=(X_test,y_test), batch_size=256)
 test_loss, test_acc = model.evaluate(X_test, y_test)
 print(test_acc)
+'''
 Output:
 Task 2.Add embedding layer to the model, did you experience any improvement?
 
