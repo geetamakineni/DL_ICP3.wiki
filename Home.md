@@ -197,5 +197,35 @@ plt.show()
 
 ![](https://github.com/geetamakineni/DL_ICP3/blob/master/Task4.PNG)
 
+***Bonus question**
+1.Predict over one sample of data and check what will bethe prediction for that.
+
+**Code:**
+
+```
+x=model.predict_classes(paded_test[[4],:])
+print("Actual Prediction",y_test[4],"Predicted Prediction",x)
+```
+
+
+**Output:**
+![](https://github.com/geetamakineni/DL_ICP3/blob/master/Task5.PNG)
+
+2.Plot loss and accuracy in Tensorboard.
+
+**Code:**
+
+```
+from time import time
+from keras.callbacks import TensorBoard
+tensorboard = TensorBoard(log_dir="/content/drive/My Drive/Colab Notebooks/logs/{}".format(time()))
+model.fit(padded_train,y_train,verbose=1,callbacks=[tensorboard], epochs=5)
+from google.colab import drive
+drive.mount('/content/drive')
+```
+
+**Output:**
+![](https://github.com/geetamakineni/DL_ICP3/blob/master/Task6.PNG)
+
 
 
