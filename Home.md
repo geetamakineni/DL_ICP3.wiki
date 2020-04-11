@@ -112,7 +112,7 @@ print(test_acc)
 
 ```
 **Output:**
-https://github.com/geetamakineni/DL_ICP3/blob/master/Task2.PNG
+![](https://github.com/geetamakineni/DL_ICP3/blob/master/Task2.PNG)
 
 
 
@@ -167,9 +167,8 @@ print(test_acc)
 ```
 
 **Output:**
-https://github.com/geetamakineni/DL_ICP3/blob/master/Task3.PNG
 
-
+![](https://github.com/geetamakineni/DL_ICP3/blob/master/Task3.PNG)
 
 **Task 4.**
 Plot the loss and accuracy using history object
@@ -195,8 +194,7 @@ plt.show()
 
 ```
 **Output:**
-https://github.com/geetamakineni/DL_ICP3/blob/master/Task4.PNG
-
+![](https://github.com/geetamakineni/DL_ICP3/blob/master/Task4.PNG)
 
 
 
